@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16 04:05:58",
+  "generated_at": "2026-12-16 19:17:37",
   "macro_brasil": {
-    "updated_at": "2026-12-16 04:05:18",
-    "rows": 51900,
-    "indicators": 49,
+    "updated_at": "2026-12-16 19:16:55",
+    "rows": 51349,
+    "indicators": 48,
     "path": "data/macro_brasil_snapshot.csv.gz"
   },
   "macro_eua": {
-    "updated_at": "2026-12-16 04:05:34",
-    "rows": 58769,
+    "updated_at": "2026-12-16 19:17:10",
+    "rows": 58771,
     "indicators": 21,
     "path": "data/macro_eua_snapshot.csv.gz"
   },
   "tesouro_direto": {
-    "updated_at": "2026-12-16 04:05:58",
-    "rows": 179754,
+    "updated_at": "2026-12-16 19:17:37",
+    "rows": 179812,
     "titles": 8,
     "path": "data/tesouro_direto_snapshot.csv.gz"
   }
